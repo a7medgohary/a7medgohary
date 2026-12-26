@@ -1,6 +1,6 @@
 ### Hi, I'm Ahmed Gohary
 
-Data engineer in Cairo, Egypt. I build batch data platforms: ingestion and transformation on Spark, modelling with dbt, and the warehouse and BI layer on top. Mostly on-premise Hadoop and Oracle, some Azure.
+Data engineer in Cairo, Egypt. I build batch data platforms: ingestion and transformation on Spark, modelling with dbt, and the warehouse and BI layer on top. Mostly on-premise Hadoop and Oracle.
 
 **Currently:** Big Data Engineer at e& Egypt (Etisalat).
 
